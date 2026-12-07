@@ -112,7 +112,7 @@ export default function StudentDashboardPage() {
             </div>
             <div>
               <p className="text-[11px] uppercase tracking-widest text-amber-400 font-semibold">
-                Brindavan College of Engineering
+                Jain Institute of Technology
               </p>
               <h1 className="text-sm sm:text-base font-bold tracking-tight">
                 {data.settings.exam_title}
@@ -298,7 +298,7 @@ export default function StudentDashboardPage() {
       </main>
 
       <footer className="max-w-6xl mx-auto px-4 sm:px-6 py-6 text-center text-xs text-slate-500">
-        Brindavan College of Engineering • Module 4 – Software Project Management Examination Portal
+        Jain Institute of Technology • Module 4 – Software Project Management Examination Portal
       </footer>
     </div>
   );

@@ -310,7 +310,7 @@ export default function ExaminationPage() {
       <header className="relative z-20 sticky top-0 bg-slate-900 text-white px-3 sm:px-6 py-3 border-b border-slate-800 flex items-center justify-between gap-2">
         <div className="min-w-0">
           <p className="text-[10px] sm:text-xs text-amber-400 font-semibold uppercase tracking-wider truncate">
-            Brindavan College of Engineering • {exam.attempt.examCode}
+            Jain Institute of Technology • {exam.attempt.examCode}
           </p>
           <h1 className="text-xs sm:text-base font-bold truncate">
             {exam.student.name} ({exam.student.usn})

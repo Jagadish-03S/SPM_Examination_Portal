@@ -46,7 +46,7 @@ export default function StudentLoginPage() {
           </div>
           <div>
             <p className="text-xs uppercase tracking-widest text-amber-400 font-semibold">
-              Brindavan College of Engineering
+              Jain Institute of Technology
             </p>
             <h1 className="text-sm sm:text-base font-semibold text-slate-100">
               Module 4 – Software Project Management Examination
@@ -150,7 +150,7 @@ export default function StudentLoginPage() {
       </main>
 
       <footer className="max-w-6xl w-full mx-auto text-center text-xs text-slate-400 py-2">
-        Brindavan College of Engineering • Module 4 – Software Project Management Examination Portal
+        Jain Institute of Technology • Module 4 – Software Project Management Examination Portal
       </footer>
     </div>
   );
