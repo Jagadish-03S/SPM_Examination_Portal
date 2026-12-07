@@ -1,0 +1,884 @@
+[
+  {
+    "sourceQuestionNumber": 1,
+    "questionText": "Software Project Management is best described as…",
+    "optionA": "The art and science of planning and leading software projects",
+    "optionB": "Only writing code",
+    "optionC": "Only testing and maintenance",
+    "optionD": "Only buying hardware",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 2,
+    "questionText": "SPM focuses on managing which four things?",
+    "optionA": "Plan, Price, Place, Promotion",
+    "optionB": "People, Process, Product, Project",
+    "optionC": "Profit, Policy, Power, Pace",
+    "optionD": "People, Pay, Product, Pace",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 3,
+    "questionText": "Standish Group: what fraction of ICT projects are successful?",
+    "optionA": "One half",
+    "optionB": "Two thirds",
+    "optionC": "Only one third",
+    "optionD": "Nine tenths",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 4,
+    "questionText": "Standish Group: what % of ICT projects were late?",
+    "optionA": "43%",
+    "optionB": "32%",
+    "optionC": "68%",
+    "optionD": "82%",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 5,
+    "questionText": "SDLC defines how software is…",
+    "optionA": "Planned, created, tested and delivered",
+    "optionB": "Only documented",
+    "optionC": "Only sold",
+    "optionD": "Only coded",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 6,
+    "questionText": "Which is NOT a project control variable?",
+    "optionA": "Risk",
+    "optionB": "Colour",
+    "optionC": "Time",
+    "optionD": "Scope",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 7,
+    "questionText": "The trade-off triangle relates…",
+    "optionA": "People, Process and Tools",
+    "optionB": "Scope, Risk and Team",
+    "optionC": "Time, Cost and Quality",
+    "optionD": "Plan, Do and Check",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 8,
+    "questionText": "If quality is fixed, project cost largely depends on…",
+    "optionA": "Office location",
+    "optionB": "Programming language",
+    "optionC": "Number of clients",
+    "optionD": "Time available",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 9,
+    "questionText": "Finding and reducing possible problems early is…",
+    "optionA": "Risk Management",
+    "optionB": "Process Improvement",
+    "optionC": "Scope Management",
+    "optionD": "Quality Assurance",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 10,
+    "questionText": "Defining project limits to avoid extra work is…",
+    "optionA": "Resource Allocation",
+    "optionB": "Scope Management",
+    "optionC": "Team Coordination",
+    "optionD": "Risk Management",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 11,
+    "questionText": "Projects missing deadlines or budgets (statistic)",
+    "optionA": "80%",
+    "optionB": "97%",
+    "optionC": "68%",
+    "optionD": "32%",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 12,
+    "questionText": "Businesses that value project management",
+    "optionA": "68%",
+    "optionB": "32%",
+    "optionC": "45%",
+    "optionD": "97%",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 13,
+    "questionText": "Large IT projects run over budget by on average",
+    "optionA": "45%",
+    "optionB": "80%",
+    "optionC": "32%",
+    "optionD": "97%",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 14,
+    "questionText": "A project is a planned undertaking with…",
+    "optionA": "No end date",
+    "optionB": "Specific objectives, start and end dates",
+    "optionC": "Unlimited resources",
+    "optionD": "Only routine tasks",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 15,
+    "questionText": "Which is NOT a characteristic of a project?",
+    "optionA": "Planning is required",
+    "optionB": "Limited time span",
+    "optionC": "Routine daily work",
+    "optionD": "Defined objective",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 16,
+    "questionText": "Writing a 10-line C program is…",
+    "optionA": "A complex project",
+    "optionB": "A multi-phase project",
+    "optionC": "A large project",
+    "optionD": "Not a project",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 17,
+    "questionText": "Software project progress is…",
+    "optionA": "Not visible (invisible work)",
+    "optionB": "Always physically visible",
+    "optionC": "Fixed by physical laws",
+    "optionD": "Easy to measure",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 18,
+    "questionText": "Building a flyover is an example of…",
+    "optionA": "A software project",
+    "optionB": "An infrastructure project",
+    "optionC": "An embedded project",
+    "optionD": "An in-house project",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 19,
+    "questionText": "In-house project means users and developers are…",
+    "optionA": "Contractors",
+    "optionB": "Different companies",
+    "optionC": "In the same organization",
+    "optionD": "In different countries",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 20,
+    "questionText": "The client's project manager mainly focuses on…",
+    "optionA": "Small technical details",
+    "optionB": "Writing code",
+    "optionC": "Testing",
+    "optionD": "Budget and timeline",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 21,
+    "questionText": "Stage 4 of contract management is…",
+    "optionA": "Modification & Renewal",
+    "optionB": "Obligations",
+    "optionC": "Negotiation",
+    "optionD": "Closure",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 22,
+    "questionText": "Which stage agrees timelines, costs and deliverables?",
+    "optionA": "Obligations",
+    "optionB": "Negotiation",
+    "optionC": "Request & Creation",
+    "optionD": "Closure",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 23,
+    "questionText": "Company adds new features, so the contract is…",
+    "optionA": "Closed",
+    "optionB": "Cancelled",
+    "optionC": "Modified",
+    "optionD": "Created",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 24,
+    "questionText": "Which is NOT a benefit of contract management?",
+    "optionA": "Cost savings",
+    "optionB": "Improved compliance",
+    "optionC": "Risk mitigation",
+    "optionD": "Increased penalties",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 25,
+    "questionText": "Feasibility study decides if a project is…",
+    "optionA": "Practical and worth doing",
+    "optionB": "Ready to install",
+    "optionC": "Ready to test",
+    "optionD": "Already complete",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 26,
+    "questionText": "A project is feasible if…",
+    "optionA": "Costs are greater than benefits",
+    "optionB": "Benefits are greater than costs",
+    "optionC": "It is large",
+    "optionD": "It uses new tools",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 27,
+    "questionText": "Detailed plans are made in advance for…",
+    "optionA": "All stages",
+    "optionB": "The last stage",
+    "optionC": "The first stage only",
+    "optionD": "No stage",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 28,
+    "questionText": "Project execution includes…",
+    "optionA": "Only contracts",
+    "optionB": "Only feasibility",
+    "optionC": "Only bidding",
+    "optionD": "Design, coding, testing, implementation",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 29,
+    "questionText": "Requirement elicitation is also called…",
+    "optionA": "Requirement gathering",
+    "optionB": "Design",
+    "optionC": "Coding",
+    "optionD": "Testing",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 30,
+    "questionText": "Detailed documentation of what the system must do is…",
+    "optionA": "Maintenance",
+    "optionB": "Specification",
+    "optionC": "Installation",
+    "optionD": "Integration",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 31,
+    "questionText": "User (external) design concerns…",
+    "optionA": "Internal data structure",
+    "optionB": "Contracts",
+    "optionC": "External appearance of the application",
+    "optionD": "Test cases",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 32,
+    "questionText": "Mapping requirements to system components is…",
+    "optionA": "Detailed design",
+    "optionB": "Integration",
+    "optionC": "Coding",
+    "optionD": "Architecture design",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 33,
+    "questionText": "Collecting components together and testing them is…",
+    "optionA": "Integration",
+    "optionB": "Installation",
+    "optionC": "Coding",
+    "optionD": "Specification",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 34,
+    "questionText": "Maintenance and support may be seen as…",
+    "optionA": "One huge project",
+    "optionB": "A series of minor software projects",
+    "optionC": "Not a project",
+    "optionD": "Only hardware work",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 35,
+    "questionText": "A plan must be based on a…",
+    "optionA": "Fixed budget",
+    "optionB": "Random guess",
+    "optionC": "Method of work",
+    "optionD": "Single tool",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 36,
+    "questionText": "An order-processing system in a company is a…",
+    "optionA": "Embedded system",
+    "optionB": "Game",
+    "optionC": "Voluntary system",
+    "optionD": "Compulsory system",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 37,
+    "questionText": "Air-conditioner control software is an…",
+    "optionA": "Embedded system",
+    "optionB": "Outsourced project",
+    "optionC": "Information system",
+    "optionD": "Voluntary system",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 38,
+    "questionText": "Windows, MS Office and WhatsApp are…",
+    "optionA": "Embedded systems",
+    "optionB": "Software products",
+    "optionC": "Software services",
+    "optionD": "Outsourced projects",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 39,
+    "questionText": "Companies outsource when they…",
+    "optionA": "Have no clients",
+    "optionB": "Want longer projects",
+    "optionC": "Lack expertise or others are cheaper",
+    "optionD": "Have too much money",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 40,
+    "questionText": "Which is under software SERVICES projects?",
+    "optionA": "Generic product projects",
+    "optionB": "Vertical product projects",
+    "optionC": "Game development",
+    "optionD": "Maintenance projects",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 41,
+    "questionText": "Stakeholders are people who…",
+    "optionA": "Have an interest in, and can affect or be affected by, the project",
+    "optionB": "Only write code",
+    "optionC": "Only pay money",
+    "optionD": "Only test software",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 42,
+    "questionText": "Theory W (Boehm and Ross) stands for…",
+    "optionA": "Web-Wide",
+    "optionB": "Win-Win",
+    "optionC": "Work-Week",
+    "optionD": "Waterfall",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 43,
+    "questionText": "Contractors working under legal agreements are…",
+    "optionA": "Team leaders",
+    "optionB": "External within the organization",
+    "optionC": "External to the organization",
+    "optionD": "Internal to the project team",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 44,
+    "questionText": "Project objectives describe…",
+    "optionA": "Work steps only",
+    "optionB": "Tools used",
+    "optionC": "Team size",
+    "optionD": "Desired outcomes, not work steps",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 45,
+    "questionText": "Who sets, monitors and approves changes to objectives?",
+    "optionA": "Project steering committee",
+    "optionB": "Testers",
+    "optionC": "Developers",
+    "optionD": "End users only",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 46,
+    "questionText": "In SMART, 'M' stands for…",
+    "optionA": "Manageable",
+    "optionB": "Measurable",
+    "optionC": "Modular",
+    "optionD": "Maximum",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 47,
+    "questionText": "Which is a better, measurable objective?",
+    "optionA": "Make users happy",
+    "optionB": "Improve customer relations",
+    "optionC": "Reduce customer complaints",
+    "optionD": "Do better",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 48,
+    "questionText": "A business case shows that…",
+    "optionA": "Only quality matters",
+    "optionB": "Only time matters",
+    "optionC": "Only costs matter",
+    "optionD": "Benefits justify the time, effort and money",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 49,
+    "questionText": "A project meets targets but a game doesn't sell. This shows…",
+    "optionA": "Business success differs from project success",
+    "optionB": "Project always succeeds",
+    "optionC": "Poor testing",
+    "optionD": "Poor coding",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 50,
+    "questionText": "\"Taking action to remedy hold-ups\" is…",
+    "optionA": "Staffing",
+    "optionB": "Controlling",
+    "optionC": "Monitoring",
+    "optionD": "Directing",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 51,
+    "questionText": "\"Selecting the right people for the job\" is…",
+    "optionA": "Monitoring",
+    "optionB": "Planning",
+    "optionC": "Staffing",
+    "optionD": "Organizing",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 52,
+    "questionText": "Initiating process happens…",
+    "optionA": "Continuously",
+    "optionB": "At the end",
+    "optionC": "Every day",
+    "optionD": "Only once, at the start",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 53,
+    "questionText": "Which document is written during initiation?",
+    "optionA": "Project Charter",
+    "optionB": "Source code",
+    "optionC": "User manual",
+    "optionD": "Test plan",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 54,
+    "questionText": "The 'brain' of the project is the…",
+    "optionA": "Controlling process",
+    "optionB": "Planning process",
+    "optionC": "Closing process",
+    "optionD": "Initiating process",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 55,
+    "questionText": "About 80% of money and time goes into…",
+    "optionA": "Planning process",
+    "optionB": "Initiating process",
+    "optionC": "Executing process",
+    "optionD": "Closing process",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 56,
+    "questionText": "The 'police' of the project is the…",
+    "optionA": "Executing process",
+    "optionB": "Initiating process",
+    "optionC": "Planning process",
+    "optionD": "Controlling process",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 57,
+    "questionText": "Which happens in the Project closing process?",
+    "optionA": "Documentation, training, acceptance sign-off",
+    "optionB": "Coding",
+    "optionC": "Writing the charter",
+    "optionD": "Feasibility study",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 58,
+    "questionText": "Initial plan is created…",
+    "optionA": "After testing",
+    "optionB": "After feasibility study, before requirement analysis",
+    "optionC": "After delivery",
+    "optionD": "Before feasibility study",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 59,
+    "questionText": "Estimation in project planning covers…",
+    "optionA": "Scope, Quality and Risk",
+    "optionB": "Time, Tools and Tests",
+    "optionC": "Cost, Duration and Effort",
+    "optionD": "Cost, Risk and Team",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 60,
+    "questionText": "In the project control cycle, data collection is followed by…",
+    "optionA": "Implementation",
+    "optionB": "Modelling",
+    "optionC": "Define objectives",
+    "optionD": "Data processing",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 61,
+    "questionText": "The W5HH principle was given by…",
+    "optionA": "Barry Boehm",
+    "optionB": "David Garvin",
+    "optionC": "McCall",
+    "optionD": "Dromey",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 62,
+    "questionText": "RFP is used when the…",
+    "optionA": "Vendor info is needed",
+    "optionB": "Problem is known but solution unclear",
+    "optionC": "Solution is known",
+    "optionD": "Project is closed",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 63,
+    "questionText": "RFQ is used when the…",
+    "optionA": "Project is closing",
+    "optionB": "Problem is unknown",
+    "optionC": "Solution is known and cost quotes are needed",
+    "optionD": "Vendor is unknown",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 64,
+    "questionText": "Customer changes during development are managed through…",
+    "optionA": "Ignoring changes",
+    "optionB": "Restarting project",
+    "optionC": "Contracts only",
+    "optionD": "Version control (configuration management)",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 65,
+    "questionText": "Releasing software frequently in small versions is…",
+    "optionA": "Release Management",
+    "optionB": "Change Management",
+    "optionC": "Risk Management",
+    "optionD": "Scope Management",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 66,
+    "questionText": "Which is NOT a way to evaluate feasibility of a project?",
+    "optionA": "Technical assessment",
+    "optionB": "Code review",
+    "optionC": "Cost-benefit analysis",
+    "optionD": "Cash-flow forecasting",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 67,
+    "questionText": "Setup costs include…",
+    "optionA": "Only maintenance",
+    "optionB": "Only developer salaries",
+    "optionC": "New hardware, file conversion, staff training",
+    "optionD": "Cost of running the system",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 68,
+    "questionText": "In the cash flow curve, early dip occurs because…",
+    "optionA": "Tax is paid",
+    "optionB": "Project is cancelled",
+    "optionC": "Income exceeds expenditure",
+    "optionD": "Expenditure exceeds income",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 69,
+    "questionText": "Which is NOT a cost-benefit evaluation technique?",
+    "optionA": "Function Point",
+    "optionB": "Payback period",
+    "optionC": "Net Present Value",
+    "optionD": "Internal Rate of Return",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 70,
+    "questionText": "Net profit of Project 1 (-100,000 invested, 10k, 10k, 10k, 20k, 100k)",
+    "optionA": "100,000",
+    "optionB": "50,000",
+    "optionC": "150,000",
+    "optionD": "10,000",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 71,
+    "questionText": "Payback period is the time to…",
+    "optionA": "Hire the team",
+    "optionB": "Start the project",
+    "optionC": "Recover the initial investment",
+    "optionD": "Finish coding",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 72,
+    "questionText": "ROI formula is…",
+    "optionA": "Investment / Profit",
+    "optionB": "Net profit x 100",
+    "optionC": "Total cost / Total benefit",
+    "optionD": "Average annual profit / Total investment x 100",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 73,
+    "questionText": "ROI of Project 1 (average annual profit 10,000; investment 1,00,000)",
+    "optionA": "10%",
+    "optionB": "5%",
+    "optionC": "50%",
+    "optionD": "20%",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 74,
+    "questionText": "NPV is based on the idea that…",
+    "optionA": "Time has no value",
+    "optionB": "Money today is worth more than money later",
+    "optionC": "Cash never changes",
+    "optionD": "Money later is worth more",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 75,
+    "questionText": "Discount factor for 10% rate, year 1",
+    "optionA": "0.9",
+    "optionB": "1.1",
+    "optionC": "0.9091",
+    "optionD": "0.8264",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 76,
+    "questionText": "NPV of Project 1 at 10% (slides)",
+    "optionA": "0",
+    "optionB": "-618",
+    "optionC": "50,000",
+    "optionD": "618",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 77,
+    "questionText": "IRR is the discount rate that gives an NPV of…",
+    "optionA": "Zero",
+    "optionB": "Maximum",
+    "optionC": "100",
+    "optionD": "One",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 78,
+    "questionText": "Risk occurs when the project…",
+    "optionA": "Has no team",
+    "optionB": "Deviates from its objectives",
+    "optionC": "Finishes early",
+    "optionD": "Meets all objectives",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 79,
+    "questionText": "In a risk matrix, 'Importance' refers to…",
+    "optionA": "Project length",
+    "optionB": "Team size",
+    "optionC": "Cost of damage if risk occurs",
+    "optionD": "Probability of risk",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 80,
+    "questionText": "For riskier projects we use…",
+    "optionA": "Zero cost",
+    "optionB": "Lower discount rates",
+    "optionC": "No discount rate",
+    "optionD": "Higher discount rates",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 81,
+    "questionText": "Good quality software meets objectives defined in the…",
+    "optionA": "SRS document",
+    "optionB": "Invoice",
+    "optionC": "Test report",
+    "optionD": "User manual",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 82,
+    "questionText": "Which applications may need N-version development?",
+    "optionA": "Games",
+    "optionB": "Safety-critical applications",
+    "optionC": "Simple websites",
+    "optionD": "Calculators",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 83,
+    "questionText": "Stepwise Step 1 is…",
+    "optionA": "Review plan",
+    "optionB": "Execute plan",
+    "optionC": "Identify project scope and objectives",
+    "optionD": "Allocate resources",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 84,
+    "questionText": "Step 7 (Allocate resources) also includes…",
+    "optionA": "Only buying hardware",
+    "optionB": "Only hiring",
+    "optionC": "Only coding",
+    "optionD": "Testing, code reviews, quality audits",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 85,
+    "questionText": "How many software quality models are listed?",
+    "optionA": "4",
+    "optionB": "3",
+    "optionC": "5",
+    "optionD": "2",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 86,
+    "questionText": "How many dimensions are in Garvin's quality model?",
+    "optionA": "Three",
+    "optionB": "Eight",
+    "optionC": "Four",
+    "optionD": "Eleven",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 87,
+    "questionText": "Garvin: 'Look and feel of the product' is…",
+    "optionA": "Durability",
+    "optionB": "Conformance",
+    "optionC": "Aesthetics",
+    "optionD": "Performance",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 88,
+    "questionText": "McCall's model has how many quality attributes?",
+    "optionA": "Four",
+    "optionB": "Three",
+    "optionC": "Eight",
+    "optionD": "Eleven",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 89,
+    "questionText": "McCall's three parameters are product…",
+    "optionA": "Operations, revision, transition",
+    "optionB": "Cost, time, scope",
+    "optionC": "Plan, build, run",
+    "optionD": "Design, code, test",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 90,
+    "questionText": "McCall: ease of locating and fixing bugs is…",
+    "optionA": "Usability",
+    "optionB": "Maintainability",
+    "optionC": "Portability",
+    "optionD": "Reusability",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 91,
+    "questionText": "Dromey's four high-level properties include…",
+    "optionA": "Cost, Time, Scope, Risk",
+    "optionB": "People, Process, Product, Project",
+    "optionC": "Correctness, Internal, Contextual, Descriptive",
+    "optionD": "Portability, Usability, Reliability, Testability",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 92,
+    "questionText": "Boehm's three high-level characteristics are…",
+    "optionA": "Correctness, Reliability, Usability",
+    "optionB": "Time, Cost, Quality",
+    "optionC": "Plan, Do, Check",
+    "optionD": "As-is utility, Maintainability, Portability",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 93,
+    "questionText": "Self-containedness means the software…",
+    "optionA": "Does not depend on external things to run",
+    "optionB": "Has no features",
+    "optionC": "Needs many libraries",
+    "optionD": "Is very large",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 94,
+    "questionText": "Robustness: a 100MB upload gives 'File too large' instead of a crash",
+    "optionA": "Accuracy",
+    "optionB": "Robustness",
+    "optionC": "Legibility",
+    "optionD": "Conciseness",
+    "correctOption": "B"
+  },
+  {
+    "sourceQuestionNumber": 95,
+    "questionText": "Receipt shows Rs.10,500 when student paid Rs.10,550. Violated…",
+    "optionA": "Consistency",
+    "optionB": "Legibility",
+    "optionC": "Accuracy",
+    "optionD": "Structuredness",
+    "correctOption": "C"
+  },
+  {
+    "sourceQuestionNumber": 96,
+    "questionText": "Different error messages for the same error everywhere",
+    "optionA": "Lack of Accuracy",
+    "optionB": "Lack of Completeness",
+    "optionC": "Lack of Robustness",
+    "optionD": "Lack of Consistency",
+    "correctOption": "D"
+  },
+  {
+    "sourceQuestionNumber": 97,
+    "questionText": "Tracing who changed the marks, when and why is…",
+    "optionA": "Accountability",
+    "optionB": "Conciseness",
+    "optionC": "Completeness",
+    "optionD": "Consistency",
+    "correctOption": "A"
+  },
+  {
+    "sourceQuestionNumber": 98,
+    "questionText": "Doing the same work with LESS code and no extra junk",
+    "optionA": "Structuredness",
+    "optionB": "Conciseness",
+    "optionC": "Legibility",
+    "optionD": "Completeness",
+    "correctOption": "B"
+  }
+]
